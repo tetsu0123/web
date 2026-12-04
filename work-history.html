@@ -66,6 +66,14 @@ main:has(input[value="domestic"]:checked) [data-kinds]:not([data-kinds~="domesti
 main:has(input[value="magazine-short"]:checked) .book-title{display:none}
 main:has(input[value="magazine-short"]:checked) span.short-title{display:inline}
 main:has(input[value="magazine-short"]:checked) p.short-title{display:block}
+/* 年別ナビと各年の見出しの数字だけに適用。 */
+@font-face{
+  font-family:"Noto Sans JP Years";
+  src:url("https://fonts.gstatic.com/l/font?kit=-F62fjtqLzI2JPCgQBnw7HFowxoA4mZXtN4gIu5Y9g&skey=72472b0eb8793570&v=v57") format("woff2");
+  font-style:normal;font-weight:100 900;font-display:swap;unicode-range:U+0030-0039;
+}
+.years a[href^="#y"]{font-family:"Noto Sans JP Years",var(--sans)}
+section>h2[id^="y"]{font-family:"Noto Sans JP Years",Georgia,"Times New Roman",serif}
 </style></head><body id="top"><div class="wrap">
 <header><a class="name" href="index.html">佐野徹夜</a><nav aria-label="サイトナビゲーション"><a href="index.html">公式サイトトップ</a></nav></header>
 <main><h1>仕事履歴</h1>
